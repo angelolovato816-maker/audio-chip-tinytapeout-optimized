@@ -1,0 +1,39 @@
+# Tiny Tapeout project information
+project:
+  title: "OVR Audio Chip"
+  author: "Original Vision Research"
+  description: "Three-voice programmable audio synthesizer with serial register writes and 16-bit sample output."
+  language: "Verilog"
+  clock_hz: 49152000
+  tiles: "8x4"
+  top_module: "tt_um_audio_chip"
+  source_files:
+    - "src/audio_chip.v"
+
+pinout:
+  ui[0]: "SERIAL_DATA_IN"
+  ui[1]: "SERIAL_CLOCK"
+  ui[2]: "CHIP_SELECT_N"
+  ui[3]: ""
+  ui[4]: ""
+  ui[5]: ""
+  ui[6]: ""
+  ui[7]: ""
+  uo[0]: "SAMPLE_OUT_0"
+  uo[1]: "SAMPLE_OUT_1"
+  uo[2]: "SAMPLE_OUT_2"
+  uo[3]: "SAMPLE_OUT_3"
+  uo[4]: "SAMPLE_OUT_4"
+  uo[5]: "SAMPLE_OUT_5"
+  uo[6]: "SAMPLE_OUT_6"
+  uo[7]: "SAMPLE_OUT_7"
+  uio[0]: "SAMPLE_OUT_8"
+  uio[1]: "SAMPLE_OUT_9"
+  uio[2]: "SAMPLE_OUT_10"
+  uio[3]: "SAMPLE_OUT_11"
+  uio[4]: "SAMPLE_OUT_12"
+  uio[5]: "SAMPLE_OUT_13"
+  uio[6]: "SAMPLE_OUT_14"
+  uio[7]: "SAMPLE_OUT_15"
+
+yaml_version: 6
